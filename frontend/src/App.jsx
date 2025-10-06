@@ -148,12 +148,7 @@ export default function SarcasmDetector() {
               </div>
             </div>
           )}
-        </div>
-
-        {/* Footer */}
-        <div className="text-center mt-6 text-sm text-gray-500">
-          Powered by machine learning & a touch of magic ✨
-        </div>
+        </div>       
       </div>
 
       <style jsx>{`
